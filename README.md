@@ -35,7 +35,7 @@ SimcypR is **not on CRAN**. It is distributed by Simcyp support and can be reque
 
 | File | Description |
 |------|-------------|
-| `SimcypR_26.0.388.zip` | SimcypR Windows binary package |
+| `SimcypR_26.0.389.zip` | SimcypR Windows binary package |
 | `Install_SimcypR_Package.R` | Interactive installer for SimcypR and its CRAN dependencies |
 
 * A folder named *V26 SimcypR Package Example Scripts* on the *Miscellaneous Files* page, with example scripts and workspaces.
@@ -54,10 +54,10 @@ The script checks your R version, installs the required CRAN dependencies (read 
 Install the CRAN packages listed under `Imports` in the package's `DESCRIPTION` file, then install the archive without unzipping it (RStudio: Tools > Install Packages > Package Archive File), or run:
 
 ```r
-install.packages("path/to/SimcypR_26.0.388.zip", repos = NULL, type = "win.binary")
+install.packages("path/to/SimcypR_26.0.389.zip", repos = NULL, type = "win.binary")
 ```
 
-The current released version is SimcypR `26.0.388`.
+The current released version is SimcypR `26.0.389`.
 
 ## Getting started
 
