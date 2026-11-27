@@ -20,3 +20,6 @@
 # ignoring Rproj files
 *.Rproj
 
+
+# Workspace upgrader working folder (local only)
+wks upgrader B1624/
