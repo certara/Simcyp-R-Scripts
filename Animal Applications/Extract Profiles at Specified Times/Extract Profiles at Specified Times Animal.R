@@ -76,7 +76,8 @@ print(p_full)
 # simulation output, V26 returns the value at the nearest time.
 sampling_time <- c(0, 0.15, 0.5, 1, 2, 3, 4, 5, 8, 12, 20, 24)
 
-# V26: returns a numeric vector of concentrations (not list(x, y)).
+# Returns the concentrations at the requested times (a numeric vector in
+# newer builds, list(x, y) in others; handled below).
 csys_at_st <- SimcypR::GetProfileAtSpecifiedTimes_DB(
   times      = sampling_time,
   Tag        = ProfileID$Csys,
@@ -86,9 +87,17 @@ csys_at_st <- SimcypR::GetProfileAtSpecifiedTimes_DB(
   conn       = conn
 )
 
+if (is.null(csys_at_st)) {
+  stop("GetProfileAtSpecifiedTimes_DB returned NULL — the profile was not found in ",
+       db_file, ".")
+}
+# Some SimcypR builds return list(x = times, y = values) (the output of
+# stats::approx) instead of a plain numeric vector. Handle both.
+if (is.list(csys_at_st)) csys_at_st <- csys_at_st$y
+
 sampling_df <- data.frame(
   Time_h   = sampling_time,
-  CSys_mgL = csys_at_st
+  CSys_mgL = as.numeric(csys_at_st)
 )
 
 print(sampling_df)

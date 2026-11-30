@@ -26,4 +26,4 @@ This example uses the **SimcypR** package with the **V26 Animal** engine. It loa
 ## Notes
 
 - On V26, use `InitialiseAnimal(requestedVersion = 26)`. Do not pass `SpeciesID$Monkey` (or other species) into `Initialise()` — the workspace sets the animal species.
-- `GetProfileAtSpecifiedTimes_DB` returns a **numeric vector** of concentrations (nearest simulated time if an exact time is missing).
+- `GetProfileAtSpecifiedTimes_DB` gives the concentrations at the requested times.
