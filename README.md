@@ -15,8 +15,6 @@
 
 **SimcypR** is an R package that supports R script interactions with the Simcyp Simulator (V25-V26). It provides functions to initialise Simcyp, load, modify and save workspaces, run simulations and interrogate results.
 
-A second R package, **SimcypResults**, for post-simulation reporting and analysis is available upon request from simcyp.support@certara.com. It does not drive the Simulator. Use SimcypR for that.
-
 > **Note:** From Version 26 the package is named `SimcypR` (previously `Simcyp`). Update `library(Simcyp)` and `Simcyp::` calls in existing scripts to `library(SimcypR)` and `SimcypR::`.
 
 ## System Requirements
